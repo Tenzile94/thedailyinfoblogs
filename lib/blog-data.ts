@@ -166,7 +166,7 @@ Remember, digital decluttering isn't about rejecting technology—it's about usi
 The journey to digital minimalism is ongoing, but every small step creates meaningful change. Start today, and watch as your mental clarity and peace of mind improve.`,
     author: "Author",
     authorAvatar: "red",
-    date: "Nov 29, 2025",
+    date: "Oct 29, 2025",
     image: "https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800&h=500&fit=crop",
     category: "Lifestyle"
   },
@@ -380,7 +380,7 @@ The future of real estate is undeniably green. As energy costs rise, regulations
 The benefits of eco-friendly homes extend far beyond environmental impact—they create healthier, more comfortable, more valuable, and more resilient homes for generations to come.`,
     author: "Saarah Mcbride",
     authorAvatar: "green",
-    date: "Nov 29, 2025",
+    date: "Oct 29, 2025",
     image: "/eco.jpg",
     category: "Real Estate"
   },
@@ -716,7 +716,7 @@ Europe offers an unparalleled food experience, from Michelin-starred restaurants
 Remember: the best meals aren't always the most expensive—they're the ones shared with good company, in beautiful settings, with food made with care and tradition. Bon appétit, buon appetito, buen provecho, kalí órexi, and velbekomme!`,
     author: "Cruz Mcintyre",
     authorAvatar: "green",
-    date: "Nov 29, 2025",
+    date: "Oct 29, 2025",
     image: "/foodie.jpg",
     category: "Travel"
   },
@@ -1128,7 +1128,7 @@ Mastering monochrome photography will make you a better photographer overall, as
 Remember: great black-and-white photography isn't just about removing color—it's about using the absence of color to create something more powerful, more focused, and more emotionally resonant than color could ever achieve.`,
     author: "Anna",
     authorAvatar: "green",
-    date: "Nov 29, 2025",
+    date: "Oct 29, 2025",
     image: "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=800&h=500&fit=crop",
     category: "Photography"
   },
@@ -1603,7 +1603,7 @@ Start with one or two changes on your next trip. Whether it's choosing a train o
 Travel is one of life's greatest joys—let's make sure future generations can experience the same beautiful destinations, vibrant cultures, and incredible adventures. Sustainable travel isn't about giving up experiences; it's about making them better for everyone, including the planet we all share.`,
     author: "Clara Wilson",
     authorAvatar: "green",
-    date: "Nov 29, 2025",
+    date: "Oct 29, 2025",
     image: "/travel.png",
     category: "Travel"
   },
@@ -2199,7 +2199,7 @@ Minimalist design is more than an aesthetic—it's a lifestyle choice that value
 Create a space that supports the life you want to live. Minimalism isn't about having less—it's about making room for more of what truly matters: peace, clarity, focus, and joy.`,
     author: "Sophia Turner",
     authorAvatar: "green",
-    date: "Nov 29, 2025",
+    date: "Oct 29, 2025",
     image: "/interior.jpg",
     category: "Design"
   }
